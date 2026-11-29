@@ -1,2 +1,2 @@
-# gguf-model-ablation-ml
-Simple .gguf model ablation
+# mlx-model-ablation-ml
+Simple mlx model ablation
