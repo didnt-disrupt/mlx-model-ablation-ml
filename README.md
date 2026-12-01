@@ -115,7 +115,7 @@ Picking a layer should be easy after running the 'directions' command, if not tr
 - the layer chosen (biggest effect)
 - number of training prompts: more=better, run `prepare --n-train 256`, then `capture --n 256`
 
-## 9. Troubleshooting
+## _Troubleshooting_
 
 | Problem | Cause and fix |
 |---|---|
