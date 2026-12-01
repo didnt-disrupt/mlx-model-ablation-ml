@@ -133,7 +133,10 @@ Picking a layer should be easy after running the 'directions' command, if not tr
 | Harmful refusals barely drop | Try other layers, or use more train prompts. |
 | Harmless prompts start getting refused, or replies turn to nonsense | The layer is a poor choice for this model. Try a few layers earlier or later. |
 
-
+#### to-do
+- add export command that exports ablated model (literally the whole point)
+- gui maybe
+- strength parameters
 
 
 
