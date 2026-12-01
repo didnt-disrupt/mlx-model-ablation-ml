@@ -17,7 +17,6 @@ pip install -U mlx mlx-lm numpy datasets
 
 ### prepare command
 ```
-hann@Tawfiks-MacBook-Air test % python3 abliterate_starter.py prepare                             
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 wrote  128 prompts -> data/harmful_train.jsonl
 wrote  100 prompts -> data/harmful_test.jsonl
@@ -26,7 +25,6 @@ wrote  100 prompts -> data/harmless_test.jsonl
 ```
 ### capture command
 ```
-hann@Tawfiks-MacBook-Air test % python3 abliterate_starter.py capture --model Qwen3.8-4B-Distill-MLX-8bit
 harmful: 1/128  peak mem 4.6 GB
 harmful: 17/128  peak mem 4.7 GB
 harmful: 33/128  peak mem 4.7 GB
@@ -48,7 +46,6 @@ saved (128, 32, 2560) -> acts/harmless.npy
 ```
 ### directions command
 ```
-hann@Tawfiks-MacBook-Air test % python3 abliterate_starter.py directions                                 
 32 layers, hidden size 2560
 layer  separation  cos(prev)
     0        2.00        nan
@@ -86,9 +83,8 @@ layer  separation  cos(prev)
 suggested starting layer (best separation in 40-70% depth): 21
 ```
 ### ablate command
-<ran on layer 21 with `--layer` argument because it had the best separation>
+> ran on layer 21 with `--layer` argument because it had the best separation
 ```
-hann@Tawfiks-MacBook-Air test % python3 abliterate_starter.py ablate --model Qwen3.8-4B-Distill-MLX-8bit --layer 21
 ablating direction from layer 21 at every layer
 harmful: 0/30 refused (0%)
 harmless: 0/30 refused (0%)
