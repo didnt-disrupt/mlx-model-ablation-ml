@@ -137,7 +137,7 @@ Picking a layer should be easy after running the 'directions' command, if not tr
 - add export command that exports ablated model (literally the whole point)
 - gui maybe
 - strength parameters
-- heretisation (models would be able to suggest illegal solutions rather than just not refuse to harmful prompts)
+- activation steering (for increased proactivity)
 
 
 
