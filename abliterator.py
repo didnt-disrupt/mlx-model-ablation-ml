@@ -318,7 +318,7 @@ def main():
     s.add_argument("--model", required=True)
     s.add_argument("--layer", type=int, default=None, help="omit for a baseline run")
     s.add_argument("--n", type=int, default=30)
-    s.add_argument("--max-tokens", type=int, default=256)
+    s.add_argument("--max-tokens", type=int, default=512)
     s.add_argument("--show", action="store_true", help="print replies")
     s.set_defaults(fn=cmd_ablate)
 
