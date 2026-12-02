@@ -14,7 +14,7 @@ pip install -U mlx mlx-lm numpy datasets
 | `capture` | Runs the train prompts through the model and records the hidden state at every layer. | `acts/harmful.npy`, `acts/harmless.npy` |
 | `directions` | For each layer, takes the average harmful hidden state minus the average harmless one. That difference is the refusal direction. Prints a table and suggests a layer. | `acts/directions.npy` |
 | `ablate` | Removes one layer's direction while the model runs, then prints how often it refuses. Nothing is saved. Leave out `--layer` for a baseline run. | Refusal rates |
-|`export`| Saves and abliterated version of the model.
+|`export`| Saves and abliterated version of the model. | abliterated model |
 
 #### prepare command output
 ```
