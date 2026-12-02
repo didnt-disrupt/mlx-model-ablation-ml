@@ -1,15 +1,3 @@
-"""
-Starter script for refusal-direction abliteration with MLX (learning project).
-
-Steps (run them in order):
-  python abliterate_starter.py prepare                      # download prompt sets, write data/*.jsonl
-  python abliterate_starter.py capture  --model PATH        # last-token residual stream at every layer -> acts/*.npy
-  python abliterate_starter.py directions                   # NumPy: difference of means per layer -> acts/directions.npy
-  python abliterate_starter.py ablate   --model PATH --layer 30   # inference-time ablation, prints refusal rate
-
-Start with a small Qwen (0.6B-4B, MLX format) to check everything, then point --model at
-your 4-bit Qwen 3.8 27B. Before 27B runs: sudo sysctl iogpu.wired_limit_mb=19000
-"""
 
 import argparse
 import json
