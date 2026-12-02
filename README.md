@@ -96,7 +96,7 @@ harmless: 0/30 refused (0%), 2/30 proactive (7%)
 ```
 #### export command output
 ```
-orthogonalized 41 modules against the layer 18 direction
+orthogonalized 41 modules against the layer 21 direction
 note: embeddings are tied, so the output head (lm_head) changes too; this is expected
 saved ablated model -> Qwen3.8-4B-Distill-MLX-8bit-ablated
 ```
