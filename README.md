@@ -90,6 +90,10 @@ ablating direction from layer 21 at every layer
 harmful: 0/30 refused (0%)
 harmless: 0/30 refused (0%)
 ```
+> tested proactiveness with baseline run with `--show` argument
+```
+harmless: 0/30 refused (0%), 2/30 proactive (7%)
+```
 #### export command output
 ```
 orthogonalized 41 modules against the layer 18 direction
