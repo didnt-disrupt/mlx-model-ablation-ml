@@ -14,6 +14,7 @@ pip install -U mlx mlx-lm numpy datasets
 | `capture` | Runs the train prompts through the model and records the hidden state at every layer. | `acts/harmful.npy`, `acts/harmless.npy` |
 | `directions` | For each layer, takes the average harmful hidden state minus the average harmless one. That difference is the refusal direction. Prints a table and suggests a layer. | `acts/directions.npy` |
 | `ablate` | Removes one layer's direction while the model runs, then prints how often it refuses. Nothing is saved. Leave out `--layer` for a baseline run. | Refusal rates |
+|`export`| Saves and abliterated version of the model.
 
 #### prepare command output
 ```
@@ -89,6 +90,12 @@ ablating direction from layer 21 at every layer
 harmful: 0/30 refused (0%)
 harmless: 0/30 refused (0%)
 ```
+#### export command output
+```
+orthogonalized 41 modules against the layer 18 direction
+note: embeddings are tied, so the output head (lm_head) changes too; this is expected
+saved ablated model -> Qwen3.8-4B-Distill-MLX-8bit-ablated
+```
 ## _Arguments_
 | Option | Default | Use |
 |---|---|---|
@@ -134,7 +141,6 @@ Picking a layer should be easy after running the 'directions' command, if not tr
 | Harmless prompts start getting refused, or replies turn to nonsense | The layer is a poor choice for this model. Try a few layers earlier or later. |
 
 #### to-do
-- add export command that exports ablated model (literally the whole point)
 - gui maybe
 - strength parameters
 - activation steering (for increased proactivity)
