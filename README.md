@@ -106,7 +106,7 @@ saved ablated model -> Qwen3.8-4B-Distill-MLX-8bit-ablated
 | `--model` | (required) | Same model you captured with. |
 | `--layer` | none | Which layer's direction to remove. Leave it out for a **baseline** run with no removal. |
 | `--n` | 30 | Test prompts per set. More gives a more reliable rate but takes longer. |
-| `--max-tokens` | 64 | Length of each reply. Refusals start early, so 64 is enough for counting. |
+| `--max-tokens` | 512 | Length of each reply. Refusals start early and follow-ups late, so 512 is enough for counting both. |
 | `--show` | off | Print each prompt and the first 300 characters of the reply. |
 
 ## _Results_
