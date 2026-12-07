@@ -6,7 +6,7 @@ Simple mlx model surgery, runs inside terminal. The model must be in MLX format,
 pip install -U mlx mlx-lm numpy datasets
 ```
 ## _How to_
-! Run every step from the same folder. The script writes `data/` and `acts/` there, and later steps read them.
+> Run every step from the same folder. The script writes `data/` and `acts/` there, and later steps read them.
 
 | Step | What it does | Output |
 |---|---|---|
